@@ -666,6 +666,19 @@
         "fichier": "methylen_1.58.2_aarch64.dmg",
         "sha256": "f112935fdf603953bd7f70de983d1829eaae5174ce70649afcdd502209df0c6c"
       }
+    },
+    {
+      "version": "1.58.3",
+      "publieLe": "2026-12-30",
+      "plateformes": {
+        "darwin-aarch64": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdjVUTHBjRDFzQTN2ZmFTeFkzc3cxcHUxR0NmdnFrb2FYR3FqWFNPMXBzcXBMdmJWUXVpakdPVndrcWM3RmFsNk1DUHlZaWdQUWlvamsraGZrRThpeEtTRDJCKzFXK0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU4ODY1CWZpbGU6bWV0aHlsZW4uYXBwLnRhci5negp5bEhnbEhDMUN6bXZDT3JybzlFN1djS0gwdmhIZnY4QWR1Z1NXNVgyMENrUmoxYkI3S3RxMFAyTnV5eVZrQUZTQXo1Y2N5cCtlU1BUdnozT1Z4eUxCZz09Cg=="
+        }
+      },
+      "dmg": {
+        "fichier": "methylen_1.58.3_aarch64.dmg",
+        "sha256": "a4447af05ad80eb4e88856329eba980907b85bbd1550d4fcfec8f410c20301c7"
+      }
     }
   ]
 }
