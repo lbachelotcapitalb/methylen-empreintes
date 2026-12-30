@@ -1,0 +1,422 @@
+{
+  "_doc": "Empreintes SHA-256 de chaque fichier de ce bundle. `empreinte` résume la liste : sha256 du texte « <sha256>  <chemin>\\n » de chaque fichier, triés par chemin. Aucun horodatage : deux builds du même arbre doivent rendre ce fichier à l'identique.",
+  "schema": 1,
+  "algo": "sha256",
+  "version": "1.55.0",
+  "commit": "2589ec0b64ac02fca4e711563eadf889102a1ab5",
+  "empreinte": "ec4f24ee17bee68f77dc4f042fe35fc92b1eb76b4a2e2eb64457f0b99cd38ece",
+  "nombre": 82,
+  "octets": 8282701,
+  "fichiers": [
+    {
+      "chemin": "apple-touch-icon.svg",
+      "octets": 2158,
+      "sha256": "73e393b2a73bbafda9d614e0dbf330c091b4086b67635cdbe0cbbccb0860d602"
+    },
+    {
+      "chemin": "assets/BulleRetour-B-IwQTsj.js",
+      "octets": 6386,
+      "sha256": "534b2679671d1b7789d7a1778d878a86cc460a718f75b9703107cf747f0f06b4"
+    },
+    {
+      "chemin": "assets/ClotureAuto-CQaTYTIc.js",
+      "octets": 11551,
+      "sha256": "17837fb214578fa04277a4249322a8ae8786a84e0f16045699b1fad0df8e4d93"
+    },
+    {
+      "chemin": "assets/DesktopAuth-3KLquRTf.js",
+      "octets": 13749,
+      "sha256": "443ed840dcbc417858d5e414bc454e1b27f852226d9f62df0daa659fd7f6cc0c"
+    },
+    {
+      "chemin": "assets/MessageCible-BXjPjNPR.js",
+      "octets": 2123,
+      "sha256": "097663a756c1091a42cdf7a343f48a5c5cc8abfb875f9693bb3b5155c55747f7"
+    },
+    {
+      "chemin": "assets/MobileApp-Czum4-RE.js",
+      "octets": 95991,
+      "sha256": "7c3d1eed44e75e55b6b7aaa8e8cd3a868f5421272514e879dbdb1acab5423650"
+    },
+    {
+      "chemin": "assets/VisiteGuidee-Dg0FkiNq.js",
+      "octets": 7873,
+      "sha256": "14d737b4c65702ec1fae7959d5e2ece5086231abb23d1daa6ef501a62d7ddf24"
+    },
+    {
+      "chemin": "assets/agentMiseEnRoute-Bp7eTvCW.js",
+      "octets": 10713,
+      "sha256": "42894d43dcf7245606d64601c5bd5938b57a4cb15424160e240442b4c7864b99"
+    },
+    {
+      "chemin": "assets/agentPanel-CY7UbJde.js",
+      "octets": 20219,
+      "sha256": "2ffd2d194ceec7986e0c7bb36455b03541804dc4b1ca8c1df7d72bf173888978"
+    },
+    {
+      "chemin": "assets/bandeauRisqueCa3-BmOXSUg1.js",
+      "octets": 6085,
+      "sha256": "1b9cf27d6d9c24a74eb5e40db93aae949e774eebc4c703532ff6a5bcaef83540"
+    },
+    {
+      "chemin": "assets/ca3Preparer-DImanumN.js",
+      "octets": 50673,
+      "sha256": "ad50ba59e4a4a2924f23b88db81d1bf80bfdba7561a9dc0887276993e4d02b91"
+    },
+    {
+      "chemin": "assets/core-DxBnVPgq.js",
+      "octets": 1661,
+      "sha256": "bbf96cc8af1c0d95c3fdfe046a019037fda11715042226c0ce0041dc7d1343c7"
+    },
+    {
+      "chemin": "assets/dividendesPanel-DsaBfXQg.js",
+      "octets": 43307,
+      "sha256": "e8a03e02814c14deb2e5a7b6c5ff3c61361681c6960f11db760fce87f5b810b0"
+    },
+    {
+      "chemin": "assets/echeancesPanel-C31K4mkJ.js",
+      "octets": 23301,
+      "sha256": "ef05c60d4d60cea4de02160d2a3db3ad6765c545d538c2983e438259087ea3af"
+    },
+    {
+      "chemin": "assets/etatsPdf-DYmScn0W.js",
+      "octets": 8078,
+      "sha256": "787a3718794def5f543d94a7ed29512fe1939ec4a249e32c13e49b683a2620b5"
+    },
+    {
+      "chemin": "assets/fiscalPanels-BmCsSY_u.js",
+      "octets": 136049,
+      "sha256": "069d2f61b88f012850aaa41d7832e1110a7dcd1040b656a730a69c2e4d838d41"
+    },
+    {
+      "chemin": "assets/index-B8rbb-e6.js",
+      "octets": 120,
+      "sha256": "0dafd80d5b2914bb67d0ebea7f1f1991b0696aefc445105adee462b969e1c199"
+    },
+    {
+      "chemin": "assets/index-BHIq77hh.js",
+      "octets": 2546661,
+      "sha256": "f2aadff0e97470a898d4d8445bb39cfc5202da48dba3f91d2c8a7cf1e7734c08"
+    },
+    {
+      "chemin": "assets/index-BZYsez-W.css",
+      "octets": 20860,
+      "sha256": "461d84caa200300b399a278d79617015fb5119f8a667707d54f51931b6083938"
+    },
+    {
+      "chemin": "assets/index-CgZrP0yV.js",
+      "octets": 7439,
+      "sha256": "5a5b822e4b88050c6ea328084a153acf789ab9cac69e92e83b25908a28c3e902"
+    },
+    {
+      "chemin": "assets/index-CsetDzYn.js",
+      "octets": 1061,
+      "sha256": "f4d5f3a6220a2c33e81e44c16d8a28edbf9ecc762be18409494c2ef35e4ec6c4"
+    },
+    {
+      "chemin": "assets/index-DkQ563B5.js",
+      "octets": 291,
+      "sha256": "3fd2fa9292f6e14948c34891dec10278e4fe867bfbc8b164243767ef62c16816"
+    },
+    {
+      "chemin": "assets/index-Dkz9DAAe.js",
+      "octets": 433858,
+      "sha256": "acdd93150c98db70e9bdb6863bd5f2e5408715fdc66c0cd5b9f8c8033b484ae7"
+    },
+    {
+      "chemin": "assets/installMobilePanel-2FbHFmPK.js",
+      "octets": 2948,
+      "sha256": "241272207e227c23e4e41cd734195d50e60b1ca7f1beb4021af5740e3bef7b47"
+    },
+    {
+      "chemin": "assets/jeuDemo-q5OYyI38.js",
+      "octets": 218709,
+      "sha256": "29048a1fa1a578c136e98d609df930ffb292186124330d10bf86aef33c2922e2"
+    },
+    {
+      "chemin": "assets/jeuDemoSci-CboKbNJH.js",
+      "octets": 167755,
+      "sha256": "cf7c7b517d98fe0fb18a4527a35820317dc136022ec29b15b5219b575d623c46"
+    },
+    {
+      "chemin": "assets/jeuDemoSciAvantCloture-FNdvrVtg.js",
+      "octets": 105733,
+      "sha256": "aeb811a16829ebadb8ad104524946098f71818a3e5f6bc3817b3d1f70444c369"
+    },
+    {
+      "chemin": "assets/lucide-icons-CLRI3brR.js",
+      "octets": 34131,
+      "sha256": "51b96029d46973dca4d8fba2195e617a1ad2dba8867869a1d8fe448e97a496aa"
+    },
+    {
+      "chemin": "assets/margeMarchandisesPanel-B_HODnGH.js",
+      "octets": 27449,
+      "sha256": "ae19c7ba2cc742172f58d6a8adda82bf0b3de66d7af116c7b58d3776d080ea54"
+    },
+    {
+      "chemin": "assets/quittancePdf-B6K4k5us.js",
+      "octets": 3808,
+      "sha256": "37075d22cff0b74680bcb645e9e2364adfadd9997d0b83b904b77e0be8c94d36"
+    },
+    {
+      "chemin": "assets/react-vendor-BSx7bZWx.js",
+      "octets": 133922,
+      "sha256": "b8d8bf986c78a6e7fa77e899662e070913fc2116a9e03547b37712000721ab68"
+    },
+    {
+      "chemin": "assets/storage-D9HovSWz.js",
+      "octets": 1095,
+      "sha256": "004b24fe98f54a3e80abf30b28cf0fcf3a1b74fead6aeae134535a6ca229fb34"
+    },
+    {
+      "chemin": "assets/supabase-3IMqbN4E.js",
+      "octets": 207356,
+      "sha256": "456ada25a4dcdce0dd9d4c0f01bd2cd55b7f070073cc115a421993f59f35cb5c"
+    },
+    {
+      "chemin": "assets/tuto2746-BQh2kXod.js",
+      "octets": 901,
+      "sha256": "033a9f95a00ba0541d887d192c90e1bbde6de0f10a63ed60789bef2ab90ca2d5"
+    },
+    {
+      "chemin": "assets/tutorielImpots-HrR5uTMG.js",
+      "octets": 9773,
+      "sha256": "e7a06889e76e7e452d83d10340bdd14ba2d08500b69f3f0a0e2253c5db06fe88"
+    },
+    {
+      "chemin": "assets/tutorielPanel-EQfpzXgh.js",
+      "octets": 9973,
+      "sha256": "8ad3d3aea2b4042ab13d84b603d9838e1b2fc940f5e9e5d80c02fc75fc20ace7"
+    },
+    {
+      "chemin": "assets/vaultDriverTauri-Dy8ukNlp.js",
+      "octets": 2320,
+      "sha256": "44640ae49bf00fc7548d8a41ab3b442e30756eabaeb7158a4a321a9358387ad9"
+    },
+    {
+      "chemin": "assets/ventesTvaPanel-B_qt5GSJ.js",
+      "octets": 7104,
+      "sha256": "e0b4c072f5b184f84dc1291f44be67c0fb7ae12d18eb0a6aca8c67856b1b55a0"
+    },
+    {
+      "chemin": "build-env.json",
+      "octets": 159,
+      "sha256": "eea3bfc378deb0a7a0d03dbc8feec578e62ddf95e0e81439f7207ead0710d16d"
+    },
+    {
+      "chemin": "cerfa/2031-sd-2025.pdf",
+      "octets": 249171,
+      "sha256": "ac642cc3ea8517b716f3ef68af39eefcfe8beb49bbd9993812c8c95d1986f758"
+    },
+    {
+      "chemin": "cerfa/2031-sd-2026.pdf",
+      "octets": 250351,
+      "sha256": "d45d66d6f6ed7e97769b454a22ed462b1ff2c8c2b0ed5779a1448bc6996b9ac2"
+    },
+    {
+      "chemin": "cerfa/2033-sd-2025.pdf",
+      "octets": 215009,
+      "sha256": "264c870d04160d4cebf31e0c67a5795e465b0a1a4785a7e39ef15988cab0758b"
+    },
+    {
+      "chemin": "cerfa/2033-sd-2026.pdf",
+      "octets": 219975,
+      "sha256": "ce4c519097fa435e9bd0ca3956016e5e05321c6f07db341285c9f46fb177b6cb"
+    },
+    {
+      "chemin": "cerfa/2065-sd-2025.pdf",
+      "octets": 229375,
+      "sha256": "c671e1e8f7cf2ae885b410348da8dce0c1243c101550997a18553f977d2987b2"
+    },
+    {
+      "chemin": "cerfa/2065-sd-2026.pdf",
+      "octets": 210706,
+      "sha256": "c4f8d73574b6aa5667dba91ad8a918aaca3c71587f4d863938d0223f207d06de"
+    },
+    {
+      "chemin": "cerfa/2072-s-sd-2025.pdf",
+      "octets": 213993,
+      "sha256": "87b0f12a1bde24915a0b013bbc15bd69ff48ddc8b407de7d8d7dd778debef993"
+    },
+    {
+      "chemin": "cerfa/2072-s-sd-2026.pdf",
+      "octets": 140741,
+      "sha256": "95c6ff87fb503268c9cfd9941d16786bfa520df81924fc107ea84a65e0602548"
+    },
+    {
+      "chemin": "cerfa/2561-2025.pdf",
+      "octets": 70741,
+      "sha256": "a1acb9d2ac388eab76b49dcdaffacef2b6181cc0cfa4432edda198b426be51b3"
+    },
+    {
+      "chemin": "cerfa/2572-sd-2025.pdf",
+      "octets": 159726,
+      "sha256": "86b742e596d6ad4cc9ead52a45ea3343e3cbb32ca429acf0fa5992a3c9c83640"
+    },
+    {
+      "chemin": "cerfa/2572-sd-2026.pdf",
+      "octets": 170497,
+      "sha256": "629d1cbe7e056ce213d3d9101990485dbfba777f2a9d16276cf3ceb5327e168b"
+    },
+    {
+      "chemin": "cerfa/2777-sd-2026.pdf",
+      "octets": 830271,
+      "sha256": "cb6ca9767c536de739b341a701473ba510812bd37db2d23c159586603be43f37"
+    },
+    {
+      "chemin": "cerfa/3310-ca3-sd-2025.pdf",
+      "octets": 133580,
+      "sha256": "5167afb091c11c455b635ca2534b6330f9bf29683cc6caccbb218da4a2122468"
+    },
+    {
+      "chemin": "cerfa/3310-ca3-sd-2026.pdf",
+      "octets": 372707,
+      "sha256": "1d216219ce476a9a57f7f75a1da87ae42dc1ff65bd086ba0956051f4ca9accb5"
+    },
+    {
+      "chemin": "favicon.svg",
+      "octets": 2309,
+      "sha256": "25ac9a9b8ac3b57ab8f6c78b54885bd6cda0dfa940e7000541bb31b81b265984"
+    },
+    {
+      "chemin": "fonts/IBMPlexMono-400-latin-ext.woff2",
+      "octets": 8860,
+      "sha256": "f1050dc5317b43434c0aeda599d4624c774ffc162e87a8cf204b949b6a85816d"
+    },
+    {
+      "chemin": "fonts/IBMPlexMono-400-latin.woff2",
+      "octets": 10052,
+      "sha256": "c36f509c0a8f9f85f29cb44bc8701d8a9e0b14c499e77a884f789ead7093a7ac"
+    },
+    {
+      "chemin": "fonts/IBMPlexMono-500-latin-ext.woff2",
+      "octets": 8848,
+      "sha256": "77f03e26f981c582bdba3a7abed4baa2d3149211c01366bb3ab3ba7622ec4ae5"
+    },
+    {
+      "chemin": "fonts/IBMPlexMono-500-latin.woff2",
+      "octets": 10060,
+      "sha256": "a76f53ca6612e7b3828eec2311098675b7f9849ae4169a8bcef6302aec02a6c0"
+    },
+    {
+      "chemin": "fonts/IBMPlexSerif-200i-latin-ext.woff2",
+      "octets": 11676,
+      "sha256": "fe339e91b29f15ae9389ac93d2c985a5dfeedc29f6011c0e64fe3e42b12db048"
+    },
+    {
+      "chemin": "fonts/IBMPlexSerif-200i-latin.woff2",
+      "octets": 16476,
+      "sha256": "6268787c940d4120f1835b319d74fa88c6845e404b4d362eb61cd75eb5ed2ce1"
+    },
+    {
+      "chemin": "fonts/IBMPlexSerif-300i-latin-ext.woff2",
+      "octets": 11648,
+      "sha256": "afb288cee6512b31af762504cea6839326fb936cbff2bfa9152a659fec33323b"
+    },
+    {
+      "chemin": "fonts/IBMPlexSerif-300i-latin.woff2",
+      "octets": 16704,
+      "sha256": "4382a07c8d8031931f91b1e69c396973f8513d20935217c82532bd6a1ae820d8"
+    },
+    {
+      "chemin": "fonts/IBMPlexSerif-400i-latin-ext.woff2",
+      "octets": 11692,
+      "sha256": "512c8c7bbbea0993bb90a1165261ebe7b4effbfab192f09a227eb43f67a2bebd"
+    },
+    {
+      "chemin": "fonts/IBMPlexSerif-400i-latin.woff2",
+      "octets": 16024,
+      "sha256": "9daa6f3da3e4917e5da8537fe9b42a1d764f967e40920ef91cb1b01e069bd241"
+    },
+    {
+      "chemin": "fonts/Outfit-300-latin-ext.woff2",
+      "octets": 14760,
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091"
+    },
+    {
+      "chemin": "fonts/Outfit-300-latin.woff2",
+      "octets": 32228,
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12"
+    },
+    {
+      "chemin": "fonts/Outfit-400-latin-ext.woff2",
+      "octets": 14760,
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091"
+    },
+    {
+      "chemin": "fonts/Outfit-400-latin.woff2",
+      "octets": 32228,
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12"
+    },
+    {
+      "chemin": "fonts/Outfit-500-latin-ext.woff2",
+      "octets": 14760,
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091"
+    },
+    {
+      "chemin": "fonts/Outfit-500-latin.woff2",
+      "octets": 32228,
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12"
+    },
+    {
+      "chemin": "fonts/Outfit-600-latin-ext.woff2",
+      "octets": 14760,
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091"
+    },
+    {
+      "chemin": "fonts/Outfit-600-latin.woff2",
+      "octets": 32228,
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12"
+    },
+    {
+      "chemin": "fonts/Outfit-700-latin-ext.woff2",
+      "octets": 14760,
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091"
+    },
+    {
+      "chemin": "fonts/Outfit-700-latin.woff2",
+      "octets": 32228,
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12"
+    },
+    {
+      "chemin": "fonts/Outfit-800-latin-ext.woff2",
+      "octets": 14760,
+      "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091"
+    },
+    {
+      "chemin": "fonts/Outfit-800-latin.woff2",
+      "octets": 32228,
+      "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12"
+    },
+    {
+      "chemin": "icon-192.png",
+      "octets": 3363,
+      "sha256": "290e3d35fb9a0cfe2f6c26558088afe104e8a0cc307f0c4b4e54d5829d07086a"
+    },
+    {
+      "chemin": "icon-512.png",
+      "octets": 9819,
+      "sha256": "fca7b25e87ca45e69b64cd592df8cb1c91cb4b025c871f32a611b17e27229e3e"
+    },
+    {
+      "chemin": "index.html",
+      "octets": 3935,
+      "sha256": "51d923f75d1b8893ae27a2754574cb4e0c50df87d2a531898f0b05221e2416cc"
+    },
+    {
+      "chemin": "manifest.webmanifest",
+      "octets": 1203,
+      "sha256": "d293dbaec8d9d5249a213ae8feacd765d17eb7b78b59ce2faf561f3d917f856f"
+    },
+    {
+      "chemin": "sw.js",
+      "octets": 7602,
+      "sha256": "f4bda09226a7bed0cda8a5dca33e09cb63abb53c0d95591904417be6f5a610d8"
+    },
+    {
+      "chemin": "version.json",
+      "octets": 316,
+      "sha256": "5b1cf9446cf550f131b010bd44aab0504e8c3ab2a807bb635f352f16e347e735"
+    }
+  ]
+}
